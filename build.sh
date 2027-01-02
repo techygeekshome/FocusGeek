@@ -6,7 +6,7 @@
 #   FocusGeek-firefox.zip  Firefox package (Firefox manifest, files at the root)
 set -euo pipefail
 cd "$(dirname "$0")"
-FILES="background.js common.js popup.html popup.js ui.css options.html options.js blocked.html blocked.css blocked.js icons"
+FILES="links.js background.js common.js popup.html popup.js ui.css options.html options.js blocked.html blocked.css blocked.js icons"
 OUT=dist; TMP=$(mktemp -d)
 mkdir -p "$OUT"
 rm -f "$OUT"/FocusGeek*.zip
