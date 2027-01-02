@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "FocusGeek: Block Websites",
   "short_name": "FocusGeek",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Block distracting websites all the time, on a schedule or during a focus timer, with a calm blocked page. Private, no tracking.",
   "permissions": [
     "declarativeNetRequest",

@@ -126,6 +126,8 @@ Browsers keep extensions switched off in private windows unless you allow them. 
 
 FocusGeek has no account, no analytics and makes no network requests of its own. Your lists, schedule and block counts stay in your browser and are never sent anywhere.
 
+Guides and See what's new are links to our website. They are built in, and a page opens only when you click one. The link says which extension it came from, so we can count visits. It says nothing about you, and the extension itself sends nothing to us.
+
 ## ☕ Support
 
 FocusGeek is free and always will be. If it saved you some time, you can [buy us a coffee on Ko-fi](https://ko-fi.com/techygeekshome). Welcome, but never expected.
